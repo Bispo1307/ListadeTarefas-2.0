@@ -42,4 +42,4 @@ Uma lista de tarefas responsiva desenvolvida com **HTML**, **CSS** e **JavaScrip
 
 ## 🌐 Resultado final
 
-Site online: EM BREVE
+Site online: [Clique aqui](https://bispo1307.github.io/ListadeTarefas-2.0/)
